@@ -1,0 +1,74 @@
+[
+  {
+    "id": "swati-snacks-law-garden",
+    "name": "Swati Snacks",
+    "area": "Law Garden / C.G. Road",
+    "cuisines": ["Gujarati", "South Indian", "Indian snacks"],
+    "vegetarian": true,
+    "approxCostForTwoINR": 500,
+    "description": "A vegetarian restaurant known for regional Indian snacks and Gujarati favourites.",
+    "tags": ["snacks", "casual", "vegetarian", "local food"],
+    "sourceUrl": "https://www.swatisnacks.com/restaurants/ahmedabad/law-garden",
+    "costSourceUrl": "https://www.zomato.com/ahmedabad/swati-snacks-c-g-road"
+  },
+  {
+    "id": "vishalla-vasna",
+    "name": "Vishalla",
+    "area": "Vasna",
+    "cuisines": ["Gujarati", "Gujarati thali"],
+    "vegetarian": true,
+    "approxCostForTwoINR": 1700,
+    "description": "A Gujarati dining experience with a traditional village-inspired setting.",
+    "tags": ["thali", "traditional", "family", "experience", "vegetarian"],
+    "sourceUrl": "https://www.vishalla.com/",
+    "costSourceUrl": "https://www.zomato.com/ahmedabad/vishalla-vasna"
+  },
+  {
+    "id": "gordhan-thal-satellite",
+    "name": "Gordhan Thal",
+    "area": "Satellite / S.G. Highway",
+    "cuisines": ["Gujarati", "Rajasthani", "North Indian"],
+    "vegetarian": true,
+    "approxCostForTwoINR": 850,
+    "description": "A vegetarian thali restaurant serving Gujarati and regional Indian food.",
+    "tags": ["thali", "family", "vegetarian", "traditional"],
+    "sourceUrl": "https://www.zomato.com/ahmedabad/gordhan-thaal-satellite",
+    "costSourceUrl": "https://www.district.in/dining/ahmedabad/gordhan-thaal-satellite"
+  },
+  {
+    "id": "dinng-navrangpura",
+    "name": "Dinng — Momos, Bao & Ramen",
+    "area": "Navrangpura",
+    "cuisines": ["Pan-Asian", "Japanese-inspired", "Chinese-inspired"],
+    "vegetarian": true,
+    "approxCostForTwoINR": null,
+    "description": "A 100% vegetarian pan-Asian spot focused on momos, bao, ramen, and boba.",
+    "tags": ["momos", "bao", "ramen", "Asian", "vegetarian", "casual"],
+    "sourceUrl": "https://dinng.in/",
+    "costSourceUrl": null
+  },
+  {
+    "id": "navrang-restaurant-navrangpura",
+    "name": "Navrang Restaurant",
+    "area": "Vijay Char Rasta, Navrangpura",
+    "cuisines": ["North Indian", "Punjabi", "Indian"],
+    "vegetarian": true,
+    "approxCostForTwoINR": 800,
+    "description": "A vegetarian restaurant offering North Indian and Punjabi-style choices.",
+    "tags": ["Punjabi", "North Indian", "vegetarian", "casual"],
+    "sourceUrl": "https://www.navrangrestaurant.com/",
+    "costSourceUrl": "https://indiarestros.com/r/navrang-restaurant-navrangpura-0v9fd4a6tj"
+  },
+  {
+    "id": "girni-mehak-navrangpura",
+    "name": "Girni Mehak Kathiyawadi",
+    "area": "Navrangpura",
+    "cuisines": ["Kathiyawadi", "Gujarati"],
+    "vegetarian": true,
+    "approxCostForTwoINR": 500,
+    "description": "A vegetarian restaurant serving Kathiyawadi and Gujarati food.",
+    "tags": ["Kathiyawadi", "Gujarati", "rotla", "vegetarian", "casual"],
+    "sourceUrl": "https://www.girnimehakkathiywadi.in/",
+    "costSourceUrl": "https://www.swiggy.com/city/ahmedabad/gir-ni-mahek-kathiyawadi-restaurant-navrangpura-rest1450985"
+  }
+]

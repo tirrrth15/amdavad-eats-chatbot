@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f4ed" />
+    <meta name="description" content="Find a restaurant in Ahmedabad with Amdavad Eats, your local restaurant suggestion chatbot." />
+    <title>Amdavad Eats — Find your next favourite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Amdavad Eats home">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span>Amdavad <b>Eats</b></span>
+        </a>
+        <span class="city-pill"><span class="status-dot"></span> Ahmedabad, Gujarat</span>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <p class="eyebrow">YOUR LOCAL FOOD FINDER</p>
+          <h1 id="hero-title">Good food starts<br />with a <em>good question.</em></h1>
+          <p class="hero-copy">Tell me what you’re craving, where you want to go, or what you’d like to spend. I’ll find a few Ahmedabad spots worth exploring.</p>
+          <div class="hero-note"><span aria-hidden="true">✦</span> Thoughtful picks from a curated Ahmedabad list</div>
+        </section>
+
+        <section class="chat-card" aria-label="Restaurant suggestion chat">
+          <div class="chat-heading">
+            <div class="assistant-avatar" aria-hidden="true">A</div>
+            <div>
+              <h2>Amdavad Eats Assistant</h2>
+              <p><span class="status-dot"></span> Ready to help you choose</p>
+            </div>
+            <span class="ai-badge">AI ASSISTANT</span>
+          </div>
+
+          <div id="messages" class="messages" aria-live="polite" aria-relevant="additions">
+            <article class="message assistant-message">
+              <div class="message-avatar" aria-hidden="true">A</div>
+              <div class="message-content">
+                <p>Hi! What kind of food are you in the mood for? Tell me your area, cuisine, budget, or dietary preference and I’ll suggest a few places around Ahmedabad.</p>
+                <span class="message-time">JUST NOW</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="suggestions" aria-label="Try asking">
+            <button class="suggestion-chip" type="button" data-prompt="Suggest a Gujarati thali place for my family">Gujarati thali for family</button>
+            <button class="suggestion-chip" type="button" data-prompt="I want vegetarian Asian food near Navrangpura">Veg Asian near Navrangpura</button>
+            <button class="suggestion-chip" type="button" data-prompt="Find a casual place around Law Garden">Casual near Law Garden</button>
+          </div>
+
+          <form id="chat-form" class="chat-form">
+            <label class="sr-only" for="chat-input">Your restaurant question</label>
+            <input id="chat-input" name="message" type="text" maxlength="1000" placeholder="Ask for a restaurant suggestion…" autocomplete="off" required />
+            <button id="send-button" class="send-button" type="submit" aria-label="Send message">
+              <span>Send</span><span aria-hidden="true">↗</span>
+            </button>
+          </form>
+          <p class="fine-print">Suggestions use a small curated catalogue. Prices are approximate; check with the restaurant before visiting.</p>
+        </section>
+
+        <section class="how-it-works" aria-label="How it works">
+          <div><span>01</span><p>Tell us what you like</p></div>
+          <i aria-hidden="true"></i>
+          <div><span>02</span><p>Get a few thoughtful matches</p></div>
+          <i aria-hidden="true"></i>
+          <div><span>03</span><p>Explore your next meal</p></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>MADE FOR FOOD LOVERS IN AHMEDABAD</span>
+        <span>Restaurant details can change. Please verify before visiting.</span>
+      </footer>
+    </div>
+  </body>
+</html>
